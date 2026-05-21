@@ -1,0 +1,14 @@
+{
+    "name": "dependabot-pnpm-deep-update-repro",
+    "version": "1.0.0",
+    "description": "Minimal repro for dependabot-core deep_update_fallback corrupting pnpm-lock.yaml",
+    "private": true,
+    "packageManager": "pnpm@9.0.5",
+    "dependencies": {
+        "axios": "^1.0.0",
+        "lodash": "^4.0.0",
+        "socket.io": "^4.0.0",
+        "debug": "^4.0.0",
+        "dotenv": "^16.0.0"
+    }
+}
